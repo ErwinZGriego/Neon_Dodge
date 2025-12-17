@@ -25,3 +25,4 @@ Desarrollar una experiencia interactiva web basada en el género *"Bullet Hell"*
 4. Estética y Audio
 *   **Visual:** Estilo *Cyberpunk/Neon*. Fondo oscuro (pizarra) con elementos brillantes de alto contraste (Cian para el jugador, Rosa/Fucsia para enemigos). Uso de partículas para feedback visual de impactos.
 *   **Sonido:** Generación de audio en tiempo real mediante **Web Audio API** (sin archivos mp3 pesados). Sintetizadores simples para crear una atmósfera retro-futurista.
+Juega en linea con Github Pages: https://erwinzgriego.github.io/Neon_Dodge/ 
